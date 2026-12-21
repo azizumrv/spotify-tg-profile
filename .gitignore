@@ -1,0 +1,6 @@
+.venv/
+.env
+*.session
+.cache
+downloads/
+state.json

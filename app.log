@@ -1,0 +1,417 @@
+2026-12-21 14:38:25,671 DEBUG   asyncio: Using proactor: IocpProactor
+2026-12-21 14:38:25,754 INFO    sync: Старт. Python 3.15.3, Windows, yt-dlp 2026.12.12
+2026-12-21 14:38:25,755 INFO    sync: Настройки: формат=m4a, опрос=15s, допуск длительности=±5s, DEBUG=False
+2026-12-21 14:38:25,757 INFO    sync: ffmpeg: C:\Users\Aziz\AppData\Local\Microsoft\WinGet\Links\ffmpeg.EXE
+2026-12-21 14:38:25,757 INFO    sync: Подробный лог пишется в c:\Users\Aziz\Documents\code\telegram-spotify\app.log
+2026-12-21 14:38:26,104 INFO    sync: Spotify: вошли как woidead
+2026-12-21 14:38:27,341 INFO    sync: Telegram: вошли как Aziz
+2026-12-21 14:38:27,342 INFO    sync: Состояние мигрировано из старого формата (5 треков)
+2026-12-21 14:38:27,342 DEBUG   sync: Состояние загружено: загружено 10, в истории 5
+2026-12-21 14:38:27,787 DEBUG   sync: Играет: Massima - Bossyak (36 c)
+2026-12-21 14:38:27,889 DEBUG   sync: [yt-dlp] [youtube:music:search_url] Extracting URL: https://music.youtube.com/search?q=Massima%20Bossyak
+2026-12-21 14:38:27,889 DEBUG   sync: [yt-dlp] [download] Downloading playlist: Massima Bossyak
+2026-12-21 14:38:27,890 DEBUG   sync: [yt-dlp] [youtube:music:search_url] query "Massima Bossyak": Downloading web music client config
+2026-12-21 14:38:28,154 DEBUG   sync: [yt-dlp] [youtube:music:search_url] query "Massima Bossyak" page 1: Downloading API JSON
+2026-12-21 14:38:28,380 DEBUG   sync: [yt-dlp] [youtube:music:search_url] Playlist Massima Bossyak: Downloading 0 items
+2026-12-21 14:38:28,380 DEBUG   sync: [yt-dlp] [download] Finished downloading playlist: Massima Bossyak
+2026-12-21 14:38:28,381 DEBUG   sync: Поиск (YouTube Music) за 0.6 c: 0 результатов по запросу 'Massima Bossyak'
+2026-12-21 14:38:28,381 INFO    sync: В YouTube Music подходящего по длительности нет (Spotify: 125s, допуск ±5s)
+2026-12-21 14:38:28,424 DEBUG   sync: [yt-dlp] [youtube:search] Extracting URL: ytsearch8:Massima Bossyak audio
+2026-12-21 14:38:28,424 DEBUG   sync: [yt-dlp] [download] Downloading playlist: Massima Bossyak audio
+2026-12-21 14:38:28,424 DEBUG   sync: [yt-dlp] [youtube:search] query "Massima Bossyak audio": Downloading web client config
+2026-12-21 14:38:28,862 DEBUG   sync: [yt-dlp] [youtube:search] query "Massima Bossyak audio" page 1: Downloading API JSON
+2026-12-21 14:38:29,144 DEBUG   sync: [yt-dlp] [youtube:search] Playlist Massima Bossyak audio: Downloading 8 items of 8
+2026-12-21 14:38:29,144 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m1[0m of [0;94m8[0m
+2026-12-21 14:38:29,145 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m2[0m of [0;94m8[0m
+2026-12-21 14:38:29,145 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m3[0m of [0;94m8[0m
+2026-12-21 14:38:29,146 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m4[0m of [0;94m8[0m
+2026-12-21 14:38:29,146 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m5[0m of [0;94m8[0m
+2026-12-21 14:38:29,147 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m6[0m of [0;94m8[0m
+2026-12-21 14:38:29,147 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m7[0m of [0;94m8[0m
+2026-12-21 14:38:29,148 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m8[0m of [0;94m8[0m
+2026-12-21 14:38:29,148 DEBUG   sync: [yt-dlp] [download] Finished downloading playlist: Massima Bossyak audio
+2026-12-21 14:38:29,149 DEBUG   sync: Поиск (YouTube) за 0.8 c: 8 результатов по запросу 'Massima Bossyak'
+2026-12-21 14:38:29,149 DEBUG   sync:   Massima - Bossyak (Official Music Video) [sLfS-WoIKvw] 125s (разница 0s) -> подходит
+2026-12-21 14:38:29,149 DEBUG   sync:   CROWS [iDqQiiOZ-G8] 104s (разница 21s) -> не подходит
+2026-12-21 14:38:29,149 DEBUG   sync:   EU [7TgWGytetjQ] 108s (разница 17s) -> не подходит
+2026-12-21 14:38:29,149 DEBUG   sync:   Massuma – 2 Hour Afro House Set | Live in Brooklyn, NYC [0iY3ZPrXwds] 6993s (разница 6868s) -> не подходит
+2026-12-21 14:38:29,149 DEBUG   sync:   FM DX - CRo Hradec Králové - 90.5MHz, H, Trutnov/Černá hora [247km] [fR_sSf-P0Xs] 42s (разница 83s) -> не подходит
+2026-12-21 14:38:29,149 DEBUG   sync:   Massive Attack - Angel [hbe3CQamF8k] 324s (разница 199s) -> не подходит
+2026-12-21 14:38:29,149 DEBUG   sync:   Massive Attack - Karmacoma [Vi76bxT7K6U] 256s (разница 131s) -> не подходит
+2026-12-21 14:38:29,149 DEBUG   sync:   Character [EkoIfPIdKN0] 131s (разница 6s) -> не подходит
+2026-12-21 14:38:29,150 INFO    sync: Найдено совпадение (YouTube): sLfS-WoIKvw
+2026-12-21 14:38:29,150 INFO    sync: Скачиваю: Massima - Bossyak <- https://www.youtube.com/watch?v=sLfS-WoIKvw (формат m4a)
+2026-12-21 14:38:29,189 DEBUG   sync: [yt-dlp] [youtube] Extracting URL: https://www.youtube.com/watch?v=sLfS-WoIKvw
+2026-12-21 14:38:29,189 DEBUG   sync: [yt-dlp] [youtube] sLfS-WoIKvw: Downloading webpage
+2026-12-21 14:38:29,934 DEBUG   sync: [yt-dlp] [youtube] sLfS-WoIKvw: Downloading tv samsung client config
+2026-12-21 14:38:30,091 DEBUG   sync: [yt-dlp] [youtube] sLfS-WoIKvw: Downloading player 32ecd6ef-tcl
+2026-12-21 14:38:30,418 DEBUG   sync: [yt-dlp] [youtube] sLfS-WoIKvw: Downloading tv samsung player API JSON
+2026-12-21 14:38:30,567 DEBUG   sync: [yt-dlp] [youtube] sLfS-WoIKvw: Downloading visionos player API JSON
+2026-12-21 14:38:30,693 DEBUG   sync: [yt-dlp] [youtube] [jsc:deno] Solving JS challenges using deno
+2026-12-21 14:38:31,909 DEBUG   sync: [yt-dlp] [youtube] sLfS-WoIKvw: Downloading m3u8 information
+2026-12-21 14:38:32,412 DEBUG   sync: [yt-dlp] [info] sLfS-WoIKvw: Downloading 1 format(s): 140
+2026-12-21 14:38:32,453 DEBUG   sync: [yt-dlp] [download] downloads\6dFigeMC11oX6J6GlnJGKA\sLfS-WoIKvw.m4a has already been downloaded
+2026-12-21 14:38:32,453 DEBUG   sync: [yt-dlp] [download] 100% of    1.93MiB
+2026-12-21 14:38:32,552 DEBUG   sync: [yt-dlp] [ExtractAudio] Not converting audio downloads\6dFigeMC11oX6J6GlnJGKA\sLfS-WoIKvw.m4a; file is already in target format m4a
+2026-12-21 14:38:32,553 DEBUG   sync: [yt-dlp] [Metadata] Adding metadata to "downloads\6dFigeMC11oX6J6GlnJGKA\sLfS-WoIKvw.m4a"
+2026-12-21 14:38:32,626 INFO    sync: Скачано за 3.5 c, 1.9 МБ
+2026-12-21 14:38:39,027 INFO    sync: Залито в Избранное за 6.4 c (message id 597901)
+2026-12-21 14:38:39,028 DEBUG   sync: Состояние сохранено
+2026-12-21 14:38:39,256 INFO    sync: Добавлен в профиль: Massima - Bossyak
+2026-12-21 14:38:39,488 INFO    sync: Убран из профиля (самый старый): Arctic Monkeys - 505
+2026-12-21 14:38:39,489 DEBUG   sync: Состояние сохранено
+2026-12-21 14:38:39,489 INFO    sync: Профиль сейчас (5): ['Massima - Bossyak', 'Olivia Rodrigo - deja vu', '6jbYpRPTEFl1HFKHk1IC0m', '1ujxjsoNvh4XgS2fUNwkZ2', '7uDUb37h7Xdhza1eWMkoJv']
+2026-12-21 14:38:39,489 DEBUG   sync: Цикл №1 занял 12.1 c, следующий через 15s
+2026-12-21 14:38:54,920 DEBUG   sync: Играет: Massima - Bossyak (63 c)
+2026-12-21 14:38:54,921 DEBUG   sync: Цикл №2 занял 0.4 c, следующий через 15s
+2026-12-21 14:39:10,351 DEBUG   sync: Играет: Massima - Bossyak (78 c)
+2026-12-21 14:39:10,351 DEBUG   sync: Цикл №3 занял 0.4 c, следующий через 15s
+2026-12-21 14:39:25,771 DEBUG   sync: Играет: Massima - Bossyak (94 c)
+2026-12-21 14:39:25,771 DEBUG   sync: Цикл №4 занял 0.4 c, следующий через 15s
+2026-12-21 14:39:41,452 DEBUG   sync: Играет: Massima - Bossyak (109 c)
+2026-12-21 14:39:41,452 DEBUG   sync: Цикл №5 занял 0.7 c, следующий через 15s
+2026-12-21 14:39:56,867 DEBUG   sync: Играет: Massima - Bossyak (125 c)
+2026-12-21 14:39:56,867 DEBUG   sync: Цикл №6 занял 0.4 c, следующий через 15s
+2026-12-21 14:40:12,364 DEBUG   sync: Играет: Don Toliver - TORE UP (15 c)
+2026-12-21 14:40:12,364 DEBUG   sync: Играет только 15 c (< 20), жду
+2026-12-21 14:40:12,364 DEBUG   sync: Цикл №7 занял 0.5 c, следующий через 15s
+2026-12-21 14:40:27,849 DEBUG   sync: Играет: Don Toliver - TORE UP (30 c)
+2026-12-21 14:40:27,884 DEBUG   sync: [yt-dlp] [youtube:music:search_url] Extracting URL: https://music.youtube.com/search?q=Don%20Toliver%20TORE%20UP
+2026-12-21 14:40:27,884 DEBUG   sync: [yt-dlp] [download] Downloading playlist: Don Toliver TORE UP
+2026-12-21 14:40:27,884 DEBUG   sync: [yt-dlp] [youtube:music:search_url] query "Don Toliver TORE UP": Downloading web music client config
+2026-12-21 14:40:28,178 DEBUG   sync: [yt-dlp] [youtube:music:search_url] query "Don Toliver TORE UP" page 1: Downloading API JSON
+2026-12-21 14:40:28,514 DEBUG   sync: [yt-dlp] [youtube:music:search_url] Playlist Don Toliver TORE UP: Downloading 5 items of 5
+2026-12-21 14:40:28,514 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m1[0m of [0;94m5[0m
+2026-12-21 14:40:28,515 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m2[0m of [0;94m5[0m
+2026-12-21 14:40:28,515 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m3[0m of [0;94m5[0m
+2026-12-21 14:40:28,515 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m4[0m of [0;94m5[0m
+2026-12-21 14:40:28,516 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m5[0m of [0;94m5[0m
+2026-12-21 14:40:28,516 DEBUG   sync: [yt-dlp] [download] Finished downloading playlist: Don Toliver TORE UP
+2026-12-21 14:40:28,517 DEBUG   sync: Поиск (YouTube Music) за 0.7 c: 5 результатов по запросу 'Don Toliver TORE UP'
+2026-12-21 14:40:28,517 DEBUG   sync:   пропуск (нет длительности/id): None
+2026-12-21 14:40:28,517 DEBUG   sync:   пропуск (нет длительности/id): None
+2026-12-21 14:40:28,517 DEBUG   sync:   пропуск (нет длительности/id): None
+2026-12-21 14:40:28,517 DEBUG   sync:   пропуск (нет длительности/id): None
+2026-12-21 14:40:28,517 DEBUG   sync:   пропуск (нет длительности/id): None
+2026-12-21 14:40:28,517 INFO    sync: В YouTube Music подходящего по длительности нет (Spotify: 126s, допуск ±5s)
+2026-12-21 14:40:28,554 DEBUG   sync: [yt-dlp] [youtube:search] Extracting URL: ytsearch8:Don Toliver TORE UP audio
+2026-12-21 14:40:28,555 DEBUG   sync: [yt-dlp] [download] Downloading playlist: Don Toliver TORE UP audio
+2026-12-21 14:40:28,555 DEBUG   sync: [yt-dlp] [youtube:search] query "Don Toliver TORE UP audio": Downloading web client config
+2026-12-21 14:40:29,011 DEBUG   sync: [yt-dlp] [youtube:search] query "Don Toliver TORE UP audio" page 1: Downloading API JSON
+2026-12-21 14:40:29,377 DEBUG   sync: [yt-dlp] [youtube:search] Playlist Don Toliver TORE UP audio: Downloading 8 items of 8
+2026-12-21 14:40:29,377 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m1[0m of [0;94m8[0m
+2026-12-21 14:40:29,378 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m2[0m of [0;94m8[0m
+2026-12-21 14:40:29,378 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m3[0m of [0;94m8[0m
+2026-12-21 14:40:29,379 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m4[0m of [0;94m8[0m
+2026-12-21 14:40:29,379 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m5[0m of [0;94m8[0m
+2026-12-21 14:40:29,380 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m6[0m of [0;94m8[0m
+2026-12-21 14:40:29,380 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m7[0m of [0;94m8[0m
+2026-12-21 14:40:29,381 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m8[0m of [0;94m8[0m
+2026-12-21 14:40:29,381 DEBUG   sync: [yt-dlp] [download] Finished downloading playlist: Don Toliver TORE UP audio
+2026-12-21 14:40:29,382 DEBUG   sync: Поиск (YouTube) за 0.9 c: 8 результатов по запросу 'Don Toliver TORE UP'
+2026-12-21 14:40:29,382 DEBUG   sync:   Don Toliver - TORE UP [Official Audio] [jQGqtCalg9Y] 128s (разница 2s) -> подходит
+2026-12-21 14:40:29,382 DEBUG   sync:   Don Toliver - TORE UP [Official Music Video] [PvtQwxZJmL8] 128s (разница 2s) -> подходит
+2026-12-21 14:40:29,382 DEBUG   sync:   Don Toliver - TORE UP | Lyrics [VaGwoBPJH_s] 128s (разница 2s) -> подходит
+2026-12-21 14:40:29,382 DEBUG   sync:   Don Toliver - Tore Up (TikTok Version) (Guitar Remix) [tf5y5kfKPCM] 156s (разница 30s) -> не подходит
+2026-12-21 14:40:29,382 DEBUG   sync:   DON TOLIVER - TORE UP but VERSION WE ALL WANTED [lLBrXNQG4-Q] 125s (разница 1s) -> подходит
+2026-12-21 14:40:29,382 DEBUG   sync:   don toliver - tore up (𝙎𝙡𝙤𝙬𝙚𝙙 + 𝙧𝙚𝙫𝙚𝙧𝙗) [JF-enLzZiqs] 150s (разница 24s) -> не подходит
+2026-12-21 14:40:29,382 DEBUG   sync:   Don Toliver - TORE UP (audio) [kTAR40ocU5g] 127s (разница 1s) -> подходит
+2026-12-21 14:40:29,382 DEBUG   sync:   TORE UP [Guitar Remix + Extended Intro]  - DinoA1 x Don Toliver [UZ_3NMDjrt8] 188s (разница 62s) -> не подходит
+2026-12-21 14:40:29,382 INFO    sync: Найдено совпадение (YouTube): kTAR40ocU5g
+2026-12-21 14:40:29,383 INFO    sync: Скачиваю: Don Toliver - TORE UP <- https://www.youtube.com/watch?v=kTAR40ocU5g (формат m4a)
+2026-12-21 14:40:29,422 DEBUG   sync: [yt-dlp] [youtube] Extracting URL: https://www.youtube.com/watch?v=kTAR40ocU5g
+2026-12-21 14:40:29,422 DEBUG   sync: [yt-dlp] [youtube] kTAR40ocU5g: Downloading webpage
+2026-12-21 14:40:30,096 DEBUG   sync: [yt-dlp] [youtube] kTAR40ocU5g: Downloading tv samsung client config
+2026-12-21 14:40:30,248 DEBUG   sync: [yt-dlp] [youtube] kTAR40ocU5g: Downloading player 32ecd6ef-tcl
+2026-12-21 14:40:30,553 DEBUG   sync: [yt-dlp] [youtube] kTAR40ocU5g: Downloading tv samsung player API JSON
+2026-12-21 14:40:30,687 DEBUG   sync: [yt-dlp] [youtube] kTAR40ocU5g: Downloading visionos player API JSON
+2026-12-21 14:40:30,810 DEBUG   sync: [yt-dlp] [youtube] [jsc:deno] Solving JS challenges using deno
+2026-12-21 14:40:31,986 DEBUG   sync: [yt-dlp] [youtube] kTAR40ocU5g: Downloading m3u8 information
+2026-12-21 14:40:32,484 DEBUG   sync: [yt-dlp] [info] kTAR40ocU5g: Downloading 1 format(s): 140
+2026-12-21 14:40:33,156 DEBUG   sync: [yt-dlp] [download] Destination: downloads\1jKXjxMWlq4BhH6f9GtZbu\kTAR40ocU5g.m4a
+2026-12-21 14:40:33,157 DEBUG   sync: [yt-dlp] [download] [0;94m  0.0%[0m of    1.96MiB at [0;32m 103.20KiB/s[0m ETA [0;33m00:19[0m
+2026-12-21 14:40:33,157 DEBUG   sync: [yt-dlp] [download] [0;94m  0.1%[0m of    1.96MiB at [0;32m 295.67KiB/s[0m ETA [0;33m00:06[0m
+2026-12-21 14:40:33,157 DEBUG   sync: [yt-dlp] [download] [0;94m  0.3%[0m of    1.96MiB at [0;32m 651.42KiB/s[0m ETA [0;33m00:03[0m
+2026-12-21 14:40:33,158 DEBUG   sync: [yt-dlp] [download] [0;94m  0.7%[0m of    1.96MiB at [0;32m   1.33MiB/s[0m ETA [0;33m00:01[0m
+2026-12-21 14:40:33,261 DEBUG   sync: [yt-dlp] [download] [0;94m  1.5%[0m of    1.96MiB at [0;32m 272.53KiB/s[0m ETA [0;33m00:07[0m
+2026-12-21 14:40:33,349 DEBUG   sync: [yt-dlp] [download] [0;94m  3.1%[0m of    1.96MiB at [0;32m 311.35KiB/s[0m ETA [0;33m00:06[0m
+2026-12-21 14:40:33,446 DEBUG   sync: [yt-dlp] [download] [0;94m  6.3%[0m of    1.96MiB at [0;32m 425.02KiB/s[0m ETA [0;33m00:04[0m
+2026-12-21 14:40:33,551 DEBUG   sync: [yt-dlp] [download] [0;94m 12.7%[0m of    1.96MiB at [0;32m 630.97KiB/s[0m ETA [0;33m00:02[0m
+2026-12-21 14:40:33,652 DEBUG   sync: [yt-dlp] [download] [0;94m 25.4%[0m of    1.96MiB at [0;32m1010.71KiB/s[0m ETA [0;33m00:01[0m
+2026-12-21 14:40:33,771 DEBUG   sync: [yt-dlp] [download] [0;94m 50.9%[0m of    1.96MiB at [0;32m   1.60MiB/s[0m ETA [0;33m00:00[0m
+2026-12-21 14:40:33,890 DEBUG   sync: [yt-dlp] [download] [0;94m100.0%[0m of    1.96MiB at [0;32m   2.64MiB/s[0m ETA [0;33m00:00[0m
+2026-12-21 14:40:33,891 DEBUG   sync: [yt-dlp] [download] 100% of    1.96MiB in [1;37m00:00:01[0m at [0;32m1.41MiB/s[0m
+2026-12-21 14:40:33,900 DEBUG   sync: [yt-dlp] [FixupM4a] Correcting container of "downloads\1jKXjxMWlq4BhH6f9GtZbu\kTAR40ocU5g.m4a"
+2026-12-21 14:40:33,974 DEBUG   sync: [yt-dlp] [ExtractAudio] Not converting audio downloads\1jKXjxMWlq4BhH6f9GtZbu\kTAR40ocU5g.m4a; file is already in target format m4a
+2026-12-21 14:40:33,975 DEBUG   sync: [yt-dlp] [Metadata] Adding metadata to "downloads\1jKXjxMWlq4BhH6f9GtZbu\kTAR40ocU5g.m4a"
+2026-12-21 14:40:34,043 INFO    sync: Скачано за 4.7 c, 2.0 МБ
+2026-12-21 14:40:40,427 INFO    sync: Залито в Избранное за 6.4 c (message id 597902)
+2026-12-21 14:40:40,428 DEBUG   sync: Состояние сохранено
+2026-12-21 14:40:40,657 INFO    sync: Добавлен в профиль: Don Toliver - TORE UP
+2026-12-21 14:40:40,884 INFO    sync: Убран из профиля (самый старый): Chase Atlantic - Friends
+2026-12-21 14:40:40,884 DEBUG   sync: Состояние сохранено
+2026-12-21 14:40:40,884 INFO    sync: Профиль сейчас (5): ['Don Toliver - TORE UP', 'Massima - Bossyak', 'Olivia Rodrigo - deja vu', '6jbYpRPTEFl1HFKHk1IC0m', '1ujxjsoNvh4XgS2fUNwkZ2']
+2026-12-21 14:40:40,885 DEBUG   sync: Цикл №8 занял 13.5 c, следующий через 15s
+2026-12-21 14:40:45,796 INFO    sync: Остановлено пользователем
+2026-12-21 14:41:03,111 DEBUG   asyncio: Using proactor: IocpProactor
+2026-12-21 14:41:03,187 INFO    sync: Старт. Python 3.15.3, Windows, yt-dlp 2026.12.12
+2026-12-21 14:41:03,188 INFO    sync: Настройки: формат=m4a, опрос=15s, допуск длительности=±5s, DEBUG=False
+2026-12-21 14:41:03,190 INFO    sync: ffmpeg: C:\Users\Aziz\AppData\Local\Microsoft\WinGet\Links\ffmpeg.EXE
+2026-12-21 14:41:03,190 INFO    sync: Подробный лог пишется в c:\Users\Aziz\Documents\code\telegram-spotify\app.log
+2026-12-21 14:41:03,541 INFO    sync: Spotify: вошли как woidead
+2026-12-21 14:41:04,474 INFO    sync: Telegram: вошли как Aziz
+2026-12-21 14:41:04,474 DEBUG   sync: Состояние загружено: загружено 12, в истории 5
+2026-12-21 14:41:04,895 DEBUG   sync: Играет: Don Toliver - TORE UP (67 c)
+2026-12-21 14:41:04,895 DEBUG   sync: Цикл №1 занял 0.4 c, следующий через 15s
+2026-12-21 14:41:20,323 DEBUG   sync: Играет: Don Toliver - TORE UP (83 c)
+2026-12-21 14:41:20,323 DEBUG   sync: Цикл №2 занял 0.4 c, следующий через 15s
+2026-12-21 14:41:35,765 DEBUG   sync: Играет: Don Toliver - TORE UP (98 c)
+2026-12-21 14:41:35,766 DEBUG   sync: Цикл №3 занял 0.4 c, следующий через 15s
+2026-12-21 14:41:51,304 DEBUG   sync: Играет: Don Toliver - TORE UP (114 c)
+2026-12-21 14:41:51,304 DEBUG   sync: Цикл №4 занял 0.5 c, следующий через 15s
+2026-12-21 14:42:06,747 DEBUG   sync: Играет: Radiohead - Jigsaw Falling Into Place (2 c)
+2026-12-21 14:42:06,747 DEBUG   sync: Играет только 2 c (< 20), жду
+2026-12-21 14:42:06,747 DEBUG   sync: Цикл №5 занял 0.4 c, следующий через 15s
+2026-12-21 14:42:22,520 DEBUG   sync: Играет: Radiohead - Jigsaw Falling Into Place (17 c)
+2026-12-21 14:42:22,520 DEBUG   sync: Играет только 17 c (< 20), жду
+2026-12-21 14:42:22,520 DEBUG   sync: Цикл №6 занял 0.8 c, следующий через 15s
+2026-12-21 14:42:38,420 DEBUG   sync: Играет: Radiohead - Jigsaw Falling Into Place (33 c)
+2026-12-21 14:42:38,550 DEBUG   sync: [yt-dlp] [youtube:music:search_url] Extracting URL: https://music.youtube.com/search?q=Radiohead%20Jigsaw%20Falling%20Into%20Place
+2026-12-21 14:42:38,550 DEBUG   sync: [yt-dlp] [download] Downloading playlist: Radiohead Jigsaw Falling Into Place
+2026-12-21 14:42:38,551 DEBUG   sync: [yt-dlp] [youtube:music:search_url] query "Radiohead Jigsaw Falling Into Place": Downloading web music client config
+2026-12-21 14:42:38,817 DEBUG   sync: [yt-dlp] [youtube:music:search_url] query "Radiohead Jigsaw Falling Into Place" page 1: Downloading API JSON
+2026-12-21 14:42:39,104 DEBUG   sync: [yt-dlp] [youtube:music:search_url] Playlist Radiohead Jigsaw Falling Into Place: Downloading 5 items of 5
+2026-12-21 14:42:39,104 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m1[0m of [0;94m5[0m
+2026-12-21 14:42:39,104 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m2[0m of [0;94m5[0m
+2026-12-21 14:42:39,105 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m3[0m of [0;94m5[0m
+2026-12-21 14:42:39,105 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m4[0m of [0;94m5[0m
+2026-12-21 14:42:39,106 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m5[0m of [0;94m5[0m
+2026-12-21 14:42:39,106 DEBUG   sync: [yt-dlp] [download] Finished downloading playlist: Radiohead Jigsaw Falling Into Place
+2026-12-21 14:42:39,107 DEBUG   sync: Поиск (YouTube Music) за 0.7 c: 5 результатов по запросу 'Radiohead Jigsaw Falling Into Place'
+2026-12-21 14:42:39,107 DEBUG   sync:   пропуск (нет длительности/id): None
+2026-12-21 14:42:39,107 DEBUG   sync:   пропуск (нет длительности/id): None
+2026-12-21 14:42:39,107 DEBUG   sync:   пропуск (нет длительности/id): None
+2026-12-21 14:42:39,107 DEBUG   sync:   пропуск (нет длительности/id): None
+2026-12-21 14:42:39,107 DEBUG   sync:   пропуск (нет длительности/id): None
+2026-12-21 14:42:39,107 INFO    sync: В YouTube Music подходящего по длительности нет (Spotify: 248s, допуск ±5s)
+2026-12-21 14:42:39,146 DEBUG   sync: [yt-dlp] [youtube:search] Extracting URL: ytsearch8:Radiohead Jigsaw Falling Into Place audio
+2026-12-21 14:42:39,146 DEBUG   sync: [yt-dlp] [download] Downloading playlist: Radiohead Jigsaw Falling Into Place audio
+2026-12-21 14:42:39,146 DEBUG   sync: [yt-dlp] [youtube:search] query "Radiohead Jigsaw Falling Into Place audio": Downloading web client config
+2026-12-21 14:42:39,602 DEBUG   sync: [yt-dlp] [youtube:search] query "Radiohead Jigsaw Falling Into Place audio" page 1: Downloading API JSON
+2026-12-21 14:42:40,121 DEBUG   sync: [yt-dlp] [youtube:search] Playlist Radiohead Jigsaw Falling Into Place audio: Downloading 8 items of 8
+2026-12-21 14:42:40,121 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m1[0m of [0;94m8[0m
+2026-12-21 14:42:40,121 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m2[0m of [0;94m8[0m
+2026-12-21 14:42:40,122 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m3[0m of [0;94m8[0m
+2026-12-21 14:42:40,122 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m4[0m of [0;94m8[0m
+2026-12-21 14:42:40,123 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m5[0m of [0;94m8[0m
+2026-12-21 14:42:40,123 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m6[0m of [0;94m8[0m
+2026-12-21 14:42:40,124 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m7[0m of [0;94m8[0m
+2026-12-21 14:42:40,124 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m8[0m of [0;94m8[0m
+2026-12-21 14:42:40,125 DEBUG   sync: [yt-dlp] [download] Finished downloading playlist: Radiohead Jigsaw Falling Into Place audio
+2026-12-21 14:42:40,126 DEBUG   sync: Поиск (YouTube) за 1.0 c: 8 результатов по запросу 'Radiohead Jigsaw Falling Into Place'
+2026-12-21 14:42:40,126 DEBUG   sync:   Radiohead - Jigsaw Falling Into Place (2016 HQ Vinyl) [zOSblZX8vOo] 247s (разница 1s) -> подходит
+2026-12-21 14:42:40,126 DEBUG   sync:   Jigsaw Falling Into Place by. Radiohead [TR2HPSjcJ7I] 250s (разница 2s) -> подходит
+2026-12-21 14:42:40,126 DEBUG   sync:   Radiohead - Jigsaw Falling Into Place [GoLJJRIWCLU] 259s (разница 11s) -> не подходит
+2026-12-21 14:42:40,126 DEBUG   sync:   Radiohead - Jigsaw Falling into Place [HD] [LY42nUEHQMk] 251s (разница 3s) -> подходит
+2026-12-21 14:42:40,126 DEBUG   sync:   Radiohead - Jigsaw Falling Into Place [HQ] [X9E4hIbReaw] 249s (разница 1s) -> подходит
+2026-12-21 14:42:40,126 DEBUG   sync:   Radiohead - Jigsaw Falling Into Place (Lyrics On Screen) [JrRT7bUsY78] 249s (разница 1s) -> подходит
+2026-12-21 14:42:40,126 DEBUG   sync:   Radiohead - Jigsaw Falling Into Place (2007 / 1 HOUR * LYRICS * LOOP) [fhkXF_K05ts] 3748s (разница 3500s) -> не подходит
+2026-12-21 14:42:40,126 DEBUG   sync:   Radiohead - Jigsaw falling into place ( S L O W E D + R E V E R B ) [1onhnfROHRM] 307s (разница 59s) -> не подходит
+2026-12-21 14:42:40,126 INFO    sync: Найдено совпадение (YouTube): JrRT7bUsY78
+2026-12-21 14:42:40,127 INFO    sync: Скачиваю: Radiohead - Jigsaw Falling Into Place <- https://www.youtube.com/watch?v=JrRT7bUsY78 (формат m4a)
+2026-12-21 14:42:40,178 DEBUG   sync: [yt-dlp] [youtube] Extracting URL: https://www.youtube.com/watch?v=JrRT7bUsY78
+2026-12-21 14:42:40,179 DEBUG   sync: [yt-dlp] [youtube] JrRT7bUsY78: Downloading webpage
+2026-12-21 14:42:40,979 DEBUG   sync: [yt-dlp] [youtube] JrRT7bUsY78: Downloading tv samsung client config
+2026-12-21 14:42:41,110 DEBUG   sync: [yt-dlp] [youtube] JrRT7bUsY78: Downloading player 32ecd6ef-tcl
+2026-12-21 14:42:41,414 DEBUG   sync: [yt-dlp] [youtube] JrRT7bUsY78: Downloading tv samsung player API JSON
+2026-12-21 14:42:41,559 DEBUG   sync: [yt-dlp] [youtube] JrRT7bUsY78: Downloading visionos player API JSON
+2026-12-21 14:42:41,678 DEBUG   sync: [yt-dlp] [youtube] [jsc:deno] Solving JS challenges using deno
+2026-12-21 14:42:41,901 INFO    sync: Остановлено пользователем
+2026-12-21 14:46:44,560 DEBUG   asyncio: Using proactor: IocpProactor
+2026-12-21 14:46:44,625 INFO    sync: Старт. Python 3.15.3, Windows, yt-dlp 2026.12.12
+2026-12-21 14:46:44,626 INFO    sync: Настройки: треков=10, опрос=10с, мин. прослушивание=20с, формат=mp3, допуск длительности=±15с, пауза после ошибки=600с, DEBUG=False
+2026-12-21 14:46:44,628 INFO    sync: ffmpeg: C:\Users\Aziz\AppData\Local\Microsoft\WinGet\Links\ffmpeg.EXE
+2026-12-21 14:46:44,628 INFO    sync: Подробный лог пишется в c:\Users\Aziz\Documents\code\telegram-spotify\app.log
+2026-12-21 14:46:44,984 INFO    sync: Spotify: вошли как woidead
+2026-12-21 14:46:45,867 INFO    sync: Telegram: вошли как Aziz
+2026-12-21 14:46:45,868 DEBUG   sync: Состояние загружено: загружено 12, в истории 5
+2026-12-21 14:46:46,288 DEBUG   sync: Играет: BRANYA, MACAN - Пополам (32 c)
+2026-12-21 14:46:46,388 DEBUG   sync: [yt-dlp] [youtube:music:search_url] Extracting URL: https://music.youtube.com/search?q=BRANYA%2C%20MACAN%20%D0%9F%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0%D0%BC
+2026-12-21 14:46:46,388 DEBUG   sync: [yt-dlp] [download] Downloading playlist: BRANYA, MACAN Пополам
+2026-12-21 14:46:46,388 DEBUG   sync: [yt-dlp] [youtube:music:search_url] query "BRANYA, MACAN Пополам": Downloading web music client config
+2026-12-21 14:46:46,669 DEBUG   sync: [yt-dlp] [youtube:music:search_url] query "BRANYA, MACAN Пополам" page 1: Downloading API JSON
+2026-12-21 14:46:46,941 DEBUG   sync: [yt-dlp] [youtube:music:search_url] Playlist BRANYA, MACAN Пополам: Downloading 3 items of 3
+2026-12-21 14:46:46,941 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m1[0m of [0;94m3[0m
+2026-12-21 14:46:46,942 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m2[0m of [0;94m3[0m
+2026-12-21 14:46:46,942 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m3[0m of [0;94m3[0m
+2026-12-21 14:46:46,943 DEBUG   sync: [yt-dlp] [download] Finished downloading playlist: BRANYA, MACAN Пополам
+2026-12-21 14:46:46,944 DEBUG   sync: Поиск (YouTube Music) за 0.7 c: 3 результатов по запросу 'BRANYA, MACAN Пополам'
+2026-12-21 14:46:46,944 DEBUG   sync:   пропуск (нет длительности/id): None
+2026-12-21 14:46:46,944 DEBUG   sync:   пропуск (нет длительности/id): None
+2026-12-21 14:46:46,944 DEBUG   sync:   пропуск (нет длительности/id): None
+2026-12-21 14:46:46,944 INFO    sync: В YouTube Music подходящего по длительности нет (Spotify: 141s, допуск ±15s)
+2026-12-21 14:46:46,983 DEBUG   sync: [yt-dlp] [youtube:search] Extracting URL: ytsearch8:BRANYA, MACAN Пополам audio
+2026-12-21 14:46:46,983 DEBUG   sync: [yt-dlp] [download] Downloading playlist: BRANYA, MACAN Пополам audio
+2026-12-21 14:46:46,983 DEBUG   sync: [yt-dlp] [youtube:search] query "BRANYA, MACAN Пополам audio": Downloading web client config
+2026-12-21 14:46:47,422 DEBUG   sync: [yt-dlp] [youtube:search] query "BRANYA, MACAN Пополам audio" page 1: Downloading API JSON
+2026-12-21 14:46:47,795 DEBUG   sync: [yt-dlp] [youtube:search] Playlist BRANYA, MACAN Пополам audio: Downloading 8 items of 8
+2026-12-21 14:46:47,795 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m1[0m of [0;94m8[0m
+2026-12-21 14:46:47,796 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m2[0m of [0;94m8[0m
+2026-12-21 14:46:47,796 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m3[0m of [0;94m8[0m
+2026-12-21 14:46:47,797 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m4[0m of [0;94m8[0m
+2026-12-21 14:46:47,797 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m5[0m of [0;94m8[0m
+2026-12-21 14:46:47,798 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m6[0m of [0;94m8[0m
+2026-12-21 14:46:47,798 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m7[0m of [0;94m8[0m
+2026-12-21 14:46:47,799 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m8[0m of [0;94m8[0m
+2026-12-21 14:46:47,799 DEBUG   sync: [yt-dlp] [download] Finished downloading playlist: BRANYA, MACAN Пополам audio
+2026-12-21 14:46:47,800 DEBUG   sync: Поиск (YouTube) за 0.9 c: 8 результатов по запросу 'BRANYA, MACAN Пополам'
+2026-12-21 14:46:47,800 DEBUG   sync:   BRANYA, MACAN - ПОПОЛАМ [cgmVnhuOt-Y] 140s (разница 1s) -> подходит
+2026-12-21 14:46:47,800 DEBUG   sync:   BRANYA, MACAN - ПОПОЛАМ (Official video) [M78kEzYh2x8] 127s (разница 14s) -> подходит
+2026-12-21 14:46:47,800 DEBUG   sync:   MACAN & Branya - Пополам 2 [ZviIvCjzYgg] 159s (разница 18s) -> не подходит
+2026-12-21 14:46:47,800 DEBUG   sync:   BRANYA & MACAN-Пополам [g1MZloXNGwE] 161s (разница 20s) -> не подходит
+2026-12-21 14:46:47,800 DEBUG   sync:   MACAN, BRANYA - Пополам 2 [Премьера трека / 2023] [Iyw0TpymxkI] 157s (разница 16s) -> не подходит
+2026-12-21 14:46:47,800 DEBUG   sync:   MACAN , BRANYA - Пополам | Да я видел не мало [H66rKFb_guw] 157s (разница 16s) -> не подходит
+2026-12-21 14:46:47,800 DEBUG   sync:   Branya, Macan - Пополам ( ⬇️текст) [J1uPLFJ2Cj4] 166s (разница 25s) -> не подходит
+2026-12-21 14:46:47,800 DEBUG   sync:   MACAN & BRANYA - ПОПОЛАМ 2 (Премьера трека 2023) [BHzjqYVW_dQ] 156s (разница 15s) -> подходит
+2026-12-21 14:46:47,800 INFO    sync: Найдено совпадение (YouTube): cgmVnhuOt-Y
+2026-12-21 14:46:47,801 INFO    sync: Скачиваю: BRANYA, MACAN - Пополам <- https://www.youtube.com/watch?v=cgmVnhuOt-Y (формат mp3)
+2026-12-21 14:46:47,839 DEBUG   sync: [yt-dlp] [youtube] Extracting URL: https://www.youtube.com/watch?v=cgmVnhuOt-Y
+2026-12-21 14:46:47,839 DEBUG   sync: [yt-dlp] [youtube] cgmVnhuOt-Y: Downloading webpage
+2026-12-21 14:46:48,661 DEBUG   sync: [yt-dlp] [youtube] cgmVnhuOt-Y: Downloading tv samsung client config
+2026-12-21 14:46:48,797 DEBUG   sync: [yt-dlp] [youtube] cgmVnhuOt-Y: Downloading player 32ecd6ef-tcl
+2026-12-21 14:46:49,105 DEBUG   sync: [yt-dlp] [youtube] cgmVnhuOt-Y: Downloading tv samsung player API JSON
+2026-12-21 14:46:49,249 DEBUG   sync: [yt-dlp] [youtube] cgmVnhuOt-Y: Downloading visionos player API JSON
+2026-12-21 14:46:49,392 DEBUG   sync: [yt-dlp] [youtube] [jsc:deno] Solving JS challenges using deno
+2026-12-21 14:46:50,541 DEBUG   sync: [yt-dlp] [youtube] cgmVnhuOt-Y: Downloading m3u8 information
+2026-12-21 14:46:50,999 DEBUG   sync: [yt-dlp] [info] cgmVnhuOt-Y: Downloading 1 format(s): 251
+2026-12-21 14:46:51,051 DEBUG   sync: [yt-dlp] [download] Destination: downloads\0nqWnlvSpyqbk2Xp9mncVL\cgmVnhuOt-Y.webm
+2026-12-21 14:46:51,051 DEBUG   sync: [yt-dlp] [download] [0;94m  0.0%[0m of    2.52MiB at [0;32m Unknown B/s[0m ETA [0;33mUnknown[0m
+2026-12-21 14:46:51,052 DEBUG   sync: [yt-dlp] [download] [0;94m  0.1%[0m of    2.52MiB at [0;32m   2.86MiB/s[0m ETA [0;33m00:00[0m
+2026-12-21 14:46:51,052 DEBUG   sync: [yt-dlp] [download] [0;94m  0.3%[0m of    2.52MiB at [0;32m   5.38MiB/s[0m ETA [0;33m00:00[0m
+2026-12-21 14:46:51,052 DEBUG   sync: [yt-dlp] [download] [0;94m  0.6%[0m of    2.52MiB at [0;32m   9.76MiB/s[0m ETA [0;33m00:00[0m
+2026-12-21 14:46:51,053 DEBUG   sync: [yt-dlp] [download] [0;94m  1.2%[0m of    2.52MiB at [0;32m  10.95MiB/s[0m ETA [0;33m00:00[0m
+2026-12-21 14:46:51,055 DEBUG   sync: [yt-dlp] [download] [0;94m  2.4%[0m of    2.52MiB at [0;32m  13.03MiB/s[0m ETA [0;33m00:00[0m
+2026-12-21 14:46:51,058 DEBUG   sync: [yt-dlp] [download] [0;94m  4.9%[0m of    2.52MiB at [0;32m  16.24MiB/s[0m ETA [0;33m00:00[0m
+2026-12-21 14:46:51,060 DEBUG   sync: [yt-dlp] [download] [0;94m  9.9%[0m of    2.52MiB at [0;32m  26.17MiB/s[0m ETA [0;33m00:00[0m
+2026-12-21 14:46:51,062 DEBUG   sync: [yt-dlp] [download] [0;94m 19.8%[0m of    2.52MiB at [0;32m  42.34MiB/s[0m ETA [0;33m00:00[0m
+2026-12-21 14:46:51,067 DEBUG   sync: [yt-dlp] [download] [0;94m 39.6%[0m of    2.52MiB at [0;32m  60.40MiB/s[0m ETA [0;33m00:00[0m
+2026-12-21 14:46:51,076 DEBUG   sync: [yt-dlp] [download] [0;94m 79.2%[0m of    2.52MiB at [0;32m  79.07MiB/s[0m ETA [0;33m00:00[0m
+2026-12-21 14:46:51,086 DEBUG   sync: [yt-dlp] [download] [0;94m100.0%[0m of    2.52MiB at [0;32m  71.81MiB/s[0m ETA [0;33m00:00[0m
+2026-12-21 14:46:51,086 DEBUG   sync: [yt-dlp] [download] 100% of    2.52MiB in [1;37m00:00:00[0m at [0;32m35.33MiB/s[0m
+2026-12-21 14:46:51,181 DEBUG   sync: [yt-dlp] [ExtractAudio] Destination: downloads\0nqWnlvSpyqbk2Xp9mncVL\cgmVnhuOt-Y.mp3
+2026-12-21 14:46:52,475 DEBUG   sync: [yt-dlp] Deleting original file downloads\0nqWnlvSpyqbk2Xp9mncVL\cgmVnhuOt-Y.webm (pass -k to keep)
+2026-12-21 14:46:52,476 DEBUG   sync: [yt-dlp] [Metadata] Adding metadata to "downloads\0nqWnlvSpyqbk2Xp9mncVL\cgmVnhuOt-Y.mp3"
+2026-12-21 14:46:52,541 INFO    sync: Скачано за 4.7 c, 3.2 МБ
+2026-12-21 14:47:02,418 INFO    sync: Залито в Избранное за 9.9 c (message id 597904)
+2026-12-21 14:47:02,419 DEBUG   sync: Состояние сохранено
+2026-12-21 14:47:02,657 INFO    sync: Добавлен в профиль: BRANYA, MACAN - Пополам
+2026-12-21 14:47:02,658 DEBUG   sync: Состояние сохранено
+2026-12-21 14:47:02,658 INFO    sync: Профиль сейчас (6):
+  1. BRANYA, MACAN - Пополам
+  2. Don Toliver - TORE UP
+  3. Massima - Bossyak
+  4. Olivia Rodrigo - deja vu
+  5. 6jbYpRPTEFl1HFKHk1IC0m
+  6. 1ujxjsoNvh4XgS2fUNwkZ2
+2026-12-21 14:47:02,658 DEBUG   sync: Цикл №1 занял 16.8 c, следующий через 10s
+2026-12-21 14:47:13,102 DEBUG   sync: Играет: BRANYA, MACAN - Пополам (59 c)
+2026-12-21 14:47:13,102 DEBUG   sync: Цикл №2 занял 0.4 c, следующий через 10s
+2026-12-21 14:47:23,498 DEBUG   sync: Играет: BRANYA, MACAN - Пополам (69 c)
+2026-12-21 14:47:23,498 DEBUG   sync: Цикл №3 занял 0.4 c, следующий через 10s
+2026-12-21 14:47:33,917 DEBUG   sync: Играет: Metro Boomin, 21 Savage, Mustafa - Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa] (6 c)
+2026-12-21 14:47:33,917 DEBUG   sync: Играет только 6 c (< 20), жду
+2026-12-21 14:47:33,917 DEBUG   sync: Цикл №4 занял 0.4 c, следующий через 10s
+2026-12-21 14:47:44,360 DEBUG   sync: Играет: Metro Boomin, 21 Savage, Mustafa - Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa] (16 c)
+2026-12-21 14:47:44,360 DEBUG   sync: Играет только 16 c (< 20), жду
+2026-12-21 14:47:44,360 DEBUG   sync: Цикл №5 занял 0.4 c, следующий через 10s
+2026-12-21 14:47:54,764 DEBUG   sync: Играет: Metro Boomin, 21 Savage, Mustafa - Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa] (26 c)
+2026-12-21 14:47:54,801 DEBUG   sync: [yt-dlp] [youtube:music:search_url] Extracting URL: https://music.youtube.com/search?q=Metro%20Boomin%2C%2021%20Savage%2C%20Mustafa%20Walk%20Em%20Dow...20feat.%20Mustafa%5D
+2026-12-21 14:47:54,802 DEBUG   sync: [yt-dlp] [download] Downloading playlist: Metro Boomin, 21 Savage, Mustafa Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa]
+2026-12-21 14:47:54,802 DEBUG   sync: [yt-dlp] [youtube:music:search_url] query "Metro Boomin, 21 Savage, Mustafa Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa]": Downloading web music client config
+2026-12-21 14:47:55,053 DEBUG   sync: [yt-dlp] [youtube:music:search_url] query "Metro Boomin, 21 Savage, Mustafa Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa]" page 1: Downloading API JSON
+2026-12-21 14:47:55,343 DEBUG   sync: [yt-dlp] [youtube:music:search_url] Playlist Metro Boomin, 21 Savage, Mustafa Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa]: Downloading 0 items
+2026-12-21 14:47:55,343 DEBUG   sync: [yt-dlp] [download] Finished downloading playlist: Metro Boomin, 21 Savage, Mustafa Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa]
+2026-12-21 14:47:55,344 DEBUG   sync: Поиск (YouTube Music) за 0.6 c: 0 результатов по запросу "Metro Boomin, 21 Savage, Mustafa Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa]"
+2026-12-21 14:47:55,344 INFO    sync: В YouTube Music подходящего по длительности нет (Spotify: 310s, допуск ±15s)
+2026-12-21 14:47:55,397 DEBUG   sync: [yt-dlp] [youtube:search] Extracting URL: ytsearch8:Metro Boomin, 21 Savage, Mustafa Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa] audio
+2026-12-21 14:47:55,398 DEBUG   sync: [yt-dlp] [download] Downloading playlist: Metro Boomin, 21 Savage, Mustafa Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa] audio
+2026-12-21 14:47:55,398 DEBUG   sync: [yt-dlp] [youtube:search] query "Metro Boomin, 21 Savage, Mustafa Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa] audio": Downloading web client config
+2026-12-21 14:47:55,887 DEBUG   sync: [yt-dlp] [youtube:search] query "Metro Boomin, 21 Savage, Mustafa Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa] audio" page 1: Downloading API JSON
+2026-12-21 14:47:56,360 DEBUG   sync: [yt-dlp] [youtube:search] Playlist Metro Boomin, 21 Savage, Mustafa Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa] audio: Downloading 8 items of 8
+2026-12-21 14:47:56,360 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m1[0m of [0;94m8[0m
+2026-12-21 14:47:56,361 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m2[0m of [0;94m8[0m
+2026-12-21 14:47:56,361 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m3[0m of [0;94m8[0m
+2026-12-21 14:47:56,362 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m4[0m of [0;94m8[0m
+2026-12-21 14:47:56,362 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m5[0m of [0;94m8[0m
+2026-12-21 14:47:56,363 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m6[0m of [0;94m8[0m
+2026-12-21 14:47:56,364 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m7[0m of [0;94m8[0m
+2026-12-21 14:47:56,364 DEBUG   sync: [yt-dlp] [download] Downloading item [0;32m8[0m of [0;94m8[0m
+2026-12-21 14:47:56,365 DEBUG   sync: [yt-dlp] [download] Finished downloading playlist: Metro Boomin, 21 Savage, Mustafa Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa] audio
+2026-12-21 14:47:56,366 DEBUG   sync: Поиск (YouTube) за 1.0 c: 8 результатов по запросу "Metro Boomin, 21 Savage, Mustafa Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa]"
+2026-12-21 14:47:56,366 DEBUG   sync:   Metro Boomin, 21 Savage - Walk Em Down (Don't Kill Civilians) (Visualizer) ft. Mustafa [bCeFEHcDWi8] 312s (разница 2s) -> подходит
+2026-12-21 14:47:56,366 DEBUG   sync:   Metro Boomin, 21 Savage, Mustafa - Walk Em Down (Don't Kill Civilians) (Official Video) [XGQADLEIWF4] 333s (разница 23s) -> не подходит
+2026-12-21 14:47:56,366 DEBUG   sync:   Walk Em Down (feat. 21 Savage) [FS0Lr6Ofkcg] 165s (разница 145s) -> не подходит
+2026-12-21 14:47:56,366 DEBUG   sync:   Metro Boomin - Walk Em Down (Don't Kill Civilians) [Instrumental] [mk1xVYn8f38] 311s (разница 1s) -> подходит
+2026-12-21 14:47:56,366 DEBUG   sync:   Metro Boomin - Walk Em Down (Don't Kill Civilians) (with 21 Savage & Mustafa)[ChoppedNotSlopped] [GEwUD3YSHiY] 371s (разница 61s) -> не подходит
+2026-12-21 14:47:56,366 DEBUG   sync:   Metro Boomin, 21 Savage - Walk Em Down (Without Mustafa) [ZZ_n8APluKM] 163s (разница 147s) -> не подходит
+2026-12-21 14:47:56,366 DEBUG   sync:   Metro Boomin, 21 Savage - Walk Em Down (Don't Kill Civilians) (feat. Mustafa) (Lyrics) [f24GMc_0zzo] 311s (разница 1s) -> подходит
+2026-12-21 14:47:56,366 DEBUG   sync:   Metro Boomin, 21 Savage - Walk Em Down (Don't Kill Civilians) ft. Mustafa (BassBoosted) [60czVu894IM] 312s (разница 2s) -> подходит
+2026-12-21 14:47:56,366 INFO    sync: Найдено совпадение (YouTube): f24GMc_0zzo
+2026-12-21 14:47:56,367 INFO    sync: Скачиваю: Metro Boomin, 21 Savage, Mustafa - Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa] <- https://www.youtube.com/watch?v=f24GMc_0zzo (формат mp3)
+2026-12-21 14:47:56,407 DEBUG   sync: [yt-dlp] [youtube] Extracting URL: https://www.youtube.com/watch?v=f24GMc_0zzo
+2026-12-21 14:47:56,407 DEBUG   sync: [yt-dlp] [youtube] f24GMc_0zzo: Downloading webpage
+2026-12-21 14:47:57,214 DEBUG   sync: [yt-dlp] [youtube] f24GMc_0zzo: Downloading tv samsung client config
+2026-12-21 14:47:57,357 DEBUG   sync: [yt-dlp] [youtube] f24GMc_0zzo: Downloading player 32ecd6ef-tcl
+2026-12-21 14:47:57,664 DEBUG   sync: [yt-dlp] [youtube] f24GMc_0zzo: Downloading tv samsung player API JSON
+2026-12-21 14:47:57,805 DEBUG   sync: [yt-dlp] [youtube] f24GMc_0zzo: Downloading visionos player API JSON
+2026-12-21 14:47:57,944 DEBUG   sync: [yt-dlp] [youtube] [jsc:deno] Solving JS challenges using deno
+2026-12-21 14:47:59,109 DEBUG   sync: [yt-dlp] [youtube] f24GMc_0zzo: Downloading m3u8 information
+2026-12-21 14:47:59,551 DEBUG   sync: [yt-dlp] [info] f24GMc_0zzo: Downloading 1 format(s): 251
+2026-12-21 14:48:00,013 DEBUG   sync: [yt-dlp] [download] Destination: downloads\1UsQe17Ef7tV1ahFqHEFR3\f24GMc_0zzo.webm
+2026-12-21 14:48:00,013 DEBUG   sync: [yt-dlp] [download] [0;94m  0.0%[0m of    5.36MiB at [0;32m  85.05KiB/s[0m ETA [0;33m01:04[0m
+2026-12-21 14:48:00,013 DEBUG   sync: [yt-dlp] [download] [0;94m  0.1%[0m of    5.36MiB at [0;32m 246.76KiB/s[0m ETA [0;33m00:22[0m
+2026-12-21 14:48:00,014 DEBUG   sync: [yt-dlp] [download] [0;94m  0.1%[0m of    5.36MiB at [0;32m 564.79KiB/s[0m ETA [0;33m00:09[0m
+2026-12-21 14:48:00,014 DEBUG   sync: [yt-dlp] [download] [0;94m  0.3%[0m of    5.36MiB at [0;32m   1.16MiB/s[0m ETA [0;33m00:04[0m
+2026-12-21 14:48:00,094 DEBUG   sync: [yt-dlp] [download] [0;94m  0.6%[0m of    5.36MiB at [0;32m 335.47KiB/s[0m ETA [0;33m00:16[0m
+2026-12-21 14:48:00,158 DEBUG   sync: [yt-dlp] [download] [0;94m  1.1%[0m of    5.36MiB at [0;32m 401.94KiB/s[0m ETA [0;33m00:13[0m
+2026-12-21 14:48:00,233 DEBUG   sync: [yt-dlp] [download] [0;94m  2.3%[0m of    5.36MiB at [0;32m 549.01KiB/s[0m ETA [0;33m00:09[0m
+2026-12-21 14:48:00,314 DEBUG   sync: [yt-dlp] [download] [0;94m  4.6%[0m of    5.36MiB at [0;32m 816.21KiB/s[0m ETA [0;33m00:06[0m
+2026-12-21 14:48:00,390 DEBUG   sync: [yt-dlp] [download] [0;94m  9.3%[0m of    5.36MiB at [0;32m   1.28MiB/s[0m ETA [0;33m00:03[0m
+2026-12-21 14:48:00,479 DEBUG   sync: [yt-dlp] [download] [0;94m 18.7%[0m of    5.36MiB at [0;32m   2.09MiB/s[0m ETA [0;33m00:02[0m
+2026-12-21 14:48:00,570 DEBUG   sync: [yt-dlp] [download] [0;94m 37.3%[0m of    5.36MiB at [0;32m   3.51MiB/s[0m ETA [0;33m00:00[0m
+2026-12-21 14:48:00,657 DEBUG   sync: [yt-dlp] [download] [0;94m 74.7%[0m of    5.36MiB at [0;32m   6.10MiB/s[0m ETA [0;33m00:00[0m
+2026-12-21 14:48:01,332 DEBUG   sync: [yt-dlp] [download] [0;94m100.0%[0m of    5.36MiB at [0;32m   4.03MiB/s[0m ETA [0;33m00:00[0m
+2026-12-21 14:48:01,333 DEBUG   sync: [yt-dlp] [download] 100% of    5.36MiB in [1;37m00:00:01[0m at [0;32m3.03MiB/s[0m
+2026-12-21 14:48:01,367 DEBUG   sync: [yt-dlp] [ExtractAudio] Destination: downloads\1UsQe17Ef7tV1ahFqHEFR3\f24GMc_0zzo.mp3
+2026-12-21 14:48:04,272 DEBUG   sync: [yt-dlp] Deleting original file downloads\1UsQe17Ef7tV1ahFqHEFR3\f24GMc_0zzo.webm (pass -k to keep)
+2026-12-21 14:48:04,273 DEBUG   sync: [yt-dlp] [Metadata] Adding metadata to "downloads\1UsQe17Ef7tV1ahFqHEFR3\f24GMc_0zzo.mp3"
+2026-12-21 14:48:04,364 INFO    sync: Скачано за 8.0 c, 7.1 МБ
+2026-12-21 14:48:26,041 INFO    sync: Залито в Избранное за 21.7 c (message id 597905)
+2026-12-21 14:48:26,043 DEBUG   sync: Состояние сохранено
+2026-12-21 14:48:26,259 INFO    sync: Добавлен в профиль: Metro Boomin, 21 Savage, Mustafa - Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa]
+2026-12-21 14:48:26,260 DEBUG   sync: Состояние сохранено
+2026-12-21 14:48:26,260 INFO    sync: Профиль сейчас (7):
+  1. Metro Boomin, 21 Savage, Mustafa - Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa]
+  2. BRANYA, MACAN - Пополам
+  3. Don Toliver - TORE UP
+  4. Massima - Bossyak
+  5. Olivia Rodrigo - deja vu
+  6. 6jbYpRPTEFl1HFKHk1IC0m
+  7. 1ujxjsoNvh4XgS2fUNwkZ2
+2026-12-21 14:48:26,260 DEBUG   sync: Цикл №6 занял 31.9 c, следующий через 10s
+2026-12-21 14:48:36,677 DEBUG   sync: Играет: Metro Boomin, 21 Savage, Mustafa - Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa] (68 c)
+2026-12-21 14:48:36,677 DEBUG   sync: Цикл №7 занял 0.4 c, следующий через 10s
+2026-12-21 14:48:47,167 DEBUG   sync: Играет: Metro Boomin, 21 Savage, Mustafa - Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa] (79 c)
+2026-12-21 14:48:47,167 DEBUG   sync: Цикл №8 занял 0.5 c, следующий через 10s
+2026-12-21 14:48:57,587 DEBUG   sync: Играет: Metro Boomin, 21 Savage, Mustafa - Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa] (89 c)
+2026-12-21 14:48:57,588 DEBUG   sync: Цикл №9 занял 0.4 c, следующий через 10s
+2026-12-21 14:49:08,197 DEBUG   sync: Играет: Metro Boomin, 21 Savage, Mustafa - Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa] (100 c)
+2026-12-21 14:49:08,197 DEBUG   sync: Цикл №10 занял 0.6 c, следующий через 10s
+2026-12-21 14:49:18,610 DEBUG   sync: Играет: Metro Boomin, 21 Savage, Mustafa - Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa] (110 c)
+2026-12-21 14:49:18,610 DEBUG   sync: Цикл №11 занял 0.4 c, следующий через 10s
+2026-12-21 14:49:29,055 DEBUG   sync: Играет: Metro Boomin, 21 Savage, Mustafa - Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa] (121 c)
+2026-12-21 14:49:29,055 DEBUG   sync: Цикл №12 занял 0.4 c, следующий через 10s
+2026-12-21 14:49:39,476 DEBUG   sync: Играет: Metro Boomin, 21 Savage, Mustafa - Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa] (131 c)
+2026-12-21 14:49:39,476 DEBUG   sync: Цикл №13 занял 0.4 c, следующий через 10s
+2026-12-21 14:49:49,919 DEBUG   sync: Играет: Metro Boomin, 21 Savage, Mustafa - Walk Em Down (Don't Kill Civilians) [with 21 Savage & feat. Mustafa] (142 c)
+2026-12-21 14:49:49,919 DEBUG   sync: Цикл №14 занял 0.4 c, следующий через 10s
